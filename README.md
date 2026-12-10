@@ -51,4 +51,8 @@ Se generan un paquete NuGet local y un ZIP de la consola en `artifacts/`. La con
 
 La inicialización nativa no equivale a login. Los callbacks locales no prueban identidad ante el servidor, pago ni derecho a recompensa; seguir las guías de validación e idempotencia. La prueba real requiere el Launcher, las cuentas y la configuración del juego. No hay credenciales reales incluidas.
 
-Se conserva la licencia [GPL-3.0](LICENSE) del material de origen. Confirmar con IDC Games las condiciones de redistribución del binario y su uso en el producto. El código nativo se importa como referencia; la DLL distribuida se verifica por hash y exports, sin afirmar una compilación reproducible ni una auditoría completa del código heredado.
+## Licencia
+
+El SDK, los ejemplos e `IDCLib2.dll` son desarrollos propios de IDC Games y se publican con [licencia MIT](LICENSE). Puedes incluirlos en juegos comerciales de código cerrado y distribuirlos con tu build sin publicar tu código. Los componentes de terceros de la biblioteca nativa están en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+El código nativo se importa como referencia; la DLL distribuida se verifica por hash y exports, sin afirmar una compilación reproducible ni una auditoría completa del código heredado.
